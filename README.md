@@ -1,74 +1,62 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# App web de planificador de gastos
 
-Currently, two official plugins are available:
+App web que permite realizar una planificación de un presupuesto y poder asignar el dinero a diferentes gastos. Se puede filtrar por gastos por categoría, editar un gasto, eliminar un gasto, visualizar mediante un gráfico los gastos realizados y el porcentaje que le queda por completar el presupuesto y, cuando se supere el presupuesto, el sistema le avisa que el 100% del presupuesto está gastado.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Pila de tecnología
 
-## React Compiler
+-  react 19.1.1
+-  react-dom 19.1.1
+-  vite 7.1.7
+-  @headlessui/react 2.2.9
+-  @heroicons/react 2.2.0
+-  typescript 5.9.3
+-  react-calendar 6.0.0
+-  react-circular-progressbar 2.2.0
+-  react-date-picker 12.0.1
+-  react-swipeable-list 1.10.0
+-  tailwindcss 4.1.14
+-  Api context
+-  useReducer
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
 
-## Expanding the ESLint configuration
+## Pantalla de App web de planificador de gastos
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+1.-Ingreso de presupuesto
+&nbsp;
+<p align="center">
+ <img src="images/Presupuesto.png" width="800"/>
+</p>
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+2.-Crear gasto
+&nbsp;
+<p align="center">
+ <img src="images/creargasto.png" width="800"/>
+</p>
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+3.-Grafico de gastos y filtro
+&nbsp;
+<p align="center">
+ <img src="images/Graficogasto.png" width="800"/>
+</p>
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+4.-Edición de gasto
+&nbsp;
+<p align="center">
+ <img src="images/ediciongasto.png" width="800"/>
+</p>
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+5.-Eliminar de gasto
+&nbsp;
+<p align="center">
+ <img src="images/Eliminargasto.png" width="800"/>
+</p>
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+6.-Sistema le avisa cuando tiene 100% gastado del presupuesto
+&nbsp;
+<p align="center">
+ <img src="images/presupuestogastado.png" width="800"/>
+</p>
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-# control-gastos-contextapi
+
+
